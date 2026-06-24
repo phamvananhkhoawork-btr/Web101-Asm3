@@ -1,0 +1,108 @@
+@media (max-width: 500px) {
+  .banner-text {
+    width: 80%;
+    top: 20%;
+  }
+
+  /* Navbar */
+  .nav-bar {
+    margin: 20px 0;
+    border: none;
+  }
+  .nav-bar,
+  .nav-left,
+  .nav-right {
+    display: block;
+  }
+  .nav-info {
+    flex-direction: row-reverse;
+    border: none !important;
+    justify-content: start;
+  }
+  .nav-left,
+  .nav-right {
+    margin: 0 auto;
+    border: none;
+    width: 80%;
+  }
+
+  /* Description */
+  .description {
+    display: block;
+  }
+  .description-item {
+    width: 100%;
+  }
+
+  /* Information */
+  .tablet {
+    display: block;
+  }
+  .information {
+    width: 100%;
+  }
+  .information-col {
+    width: 100%;
+  }
+
+  /* Certificate */
+  .certificate {
+    width: 100%;
+  }
+  .certificate h2 {
+    margin-left: 20px;
+  }
+  .certificate-row {
+    display: block;
+    border: none;
+    padding: 0;
+  }
+  .border-left {
+    border-left: none;
+    padding: 20px 0;
+    margin: 0;
+    border-top: 1px solid #f0cc56;
+    border-bottom: 1px solid #f0cc56;
+  }
+  .certificate-row-item {
+    width: 90%;
+    margin: 20px auto;
+  }
+  .certificate-row-item img {
+    width: 100%;
+    height: auto;
+  }
+
+  /* Project */
+  .project-main {
+    display: block;
+    width: 100%;
+  }
+  .project-item {
+    width: 100%;
+    margin-bottom: 40px;
+  }
+  .project-item-overall {
+    display: block;
+  }
+  .project-item-overall .year {
+    display: inline-block;
+    margin-bottom: 10px;
+    padding: 8px 15px;
+    border-radius: 18px;
+  }
+  .project-item-position p {
+    font-size: 16px;
+  }
+
+  /* Footer */
+  .footer-container {
+    width: 80%;
+  }
+  .contact p {
+    display: none;
+  }
+  .contact i {
+    font-size: 50px;
+  }
+}

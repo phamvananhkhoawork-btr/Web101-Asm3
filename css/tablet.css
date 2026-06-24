@@ -1,0 +1,91 @@
+@media (max-width: 768px) {
+  /* nav-bar */
+  .ava {
+    display: none;
+  }
+  .nav-left {
+    margin-right: 20px;
+    border-right: 1px solid #99999944;
+  }
+  .nav-right {
+    margin-left: 20px;
+    border-left: 1px solid #99999944;
+  }
+
+  /* description */
+  .description-left {
+    padding-left: 40px;
+    padding-bottom: 60px;
+  }
+
+  /* information */
+
+  .desktop {
+    display: none;
+  }
+  .tablet {
+    display: flex;
+  }
+  .information-col {
+    width: 50%;
+  }
+  .information-col .information-item {
+    margin-bottom: 20px;
+  }
+  .information {
+    width: 90%;
+    gap: 20px;
+  }
+  .information-block {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+  }
+  .information-hobby p {
+    text-align: center;
+  }
+
+  /* Certificate */
+  .certificate {
+    width: 90%;
+  }
+  .certificate-row-item img {
+    height: 130px;
+  }
+  .certificate-row-item {
+    display: block;
+    height: auto;
+  }
+  .certificate-row-item-content {
+    margin-left: 0;
+    margin-top: 10px;
+  }
+
+  /* Project */
+  .project {
+    width: 90%;
+  }
+  .project-item-position {
+    display: block;
+  }
+  .project-item-overall {
+    padding: 20px 0 10px 0;
+  }
+  .project-item-overall .year {
+    margin-left: 10px;
+    align-self: start;
+  }
+  .project-item-position p {
+    font-size: 13px;
+  }
+  .project-item-position .position {
+    margin-left: 10px;
+    margin-bottom: 10px;
+  }
+
+  /* Footer */
+  .footer-container {
+    width: 90%;
+    justify-content: space-around;
+  }
+}

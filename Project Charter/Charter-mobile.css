@@ -1,0 +1,13 @@
+@media (max-width: 500px) {
+  .scopes p {
+    width: 100%;
+  }
+
+  .scopes-item,
+  .team .container-item,
+  .primary .container-item,
+  .goals .item-detail {
+    width: 85%;
+    margin: 0 auto;
+  }
+}

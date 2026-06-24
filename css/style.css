@@ -1,0 +1,469 @@
+* {
+  font-family: fontello, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*Crop the banner image to fit the header */
+.banner {
+  position: relative;
+  height: 650px;
+  overflow: hidden;
+}
+.banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/*position the text in the center of the banner and add filter overlay */
+.banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+}
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  z-index: 2;
+}
+.banner-title {
+  text-transform: uppercase;
+  font-family: open_sanssemibold, sans-serif;
+}
+.banner-description {
+  font-size: 17px;
+  margin-top: 8px;
+}
+
+/*----------css for nav bar --------*/
+.flex {
+  display: flex;
+}
+.nav-bar {
+  justify-content: center;
+  border-bottom: 1px solid #99999944;
+}
+.nav-bar p {
+  color: black;
+  text-transform: uppercase;
+}
+i {
+  color: rgb(54, 175, 175);
+  display: flex;
+  align-items: center;
+}
+.nav-info {
+  gap: 5px;
+  justify-content: center;
+  padding: 15px 25px;
+}
+.nav-info:hover {
+  cursor: pointer;
+}
+.nav-left .nav-info {
+  border-left: 1px solid #99999944;
+}
+.nav-right .nav-info {
+  border-right: 1px solid #99999944;
+}
+.nav-left {
+  margin-right: 100px;
+}
+.nav-right {
+  margin-left: 100px;
+}
+
+/*---------css for avatar --------*/
+header {
+  position: relative;
+}
+.ava {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 10px solid white;
+  position: absolute;
+  top: 96%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/*----------css for description-------- */
+.description {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.description-item {
+  width: 50%;
+  padding: 50px 40px 20px 40px;
+  background-color: #e7e7e7;
+}
+.description-left {
+  padding-left: 23%;
+  background-color: #f1f1f1;
+}
+.description-title {
+  margin-bottom: 30px;
+  font-weight: lighter;
+}
+
+.description-content,
+.description-info {
+  font-size: 15px;
+  color: rgb(104, 104, 104);
+}
+.description-info {
+  list-style: none;
+  display: none;
+}
+
+.description-info li {
+  margin-bottom: 8px;
+}
+/*css for contact icons */
+.description-contact-icon {
+  display: none;
+}
+.description-contact-icon a {
+  text-decoration: none;
+  cursor: pointer;
+}
+.description-contact-icon i {
+  font-size: 20px;
+  margin: 5px 5px 0 0;
+}
+
+/* Css for verify form  */
+#verify-email {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+#verify-button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: rgb(39, 140, 255);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.description-form i {
+  font-size: 13px;
+  margin-top: 5px;
+  color: rgb(104, 104, 104);
+}
+#verify-email:focus {
+  outline: none;
+  border-color: rgb(39, 140, 255);
+}
+/*----------css for information --------*/
+
+.information {
+  width: 60%;
+  margin: 30px auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+}
+.information-item {
+  padding: 20px;
+  border: 1px solid rgb(219, 219, 219);
+}
+.information-item h2,
+.information-item h3,
+.information-item p {
+  color: rgb(104, 104, 104);
+}
+/*css for the heading inside each information item*/
+.information-title {
+  height: 80px;
+  display: flex;
+  align-items: center;
+}
+.information-title h2 {
+  font-size: 25px;
+
+  width: 75%;
+}
+.information-title i {
+  width: 25%;
+  font-size: 40px;
+  text-align: center;
+}
+/*css for the content inside the first row*/
+.information-content {
+  margin-left: 20px;
+}
+.information-content li {
+  margin-bottom: 15px;
+}
+.information-content li::marker {
+  color: rgb(18, 165, 165);
+  font-size: 1.5rem;
+}
+.information-content p {
+  text-align: justify;
+  margin-bottom: 5px;
+  line-height: 1.5;
+}
+.information-content .time {
+  font-style: italic;
+  font-size: 15px;
+  margin: 10px 0;
+}
+/*color background for working time*/
+.inline-block {
+  display: inline-block;
+}
+.color {
+  background-color: rgb(39, 140, 255);
+  color: white !important;
+  padding: 1px 8px;
+  border-radius: 5px;
+}
+
+/*css for the content inside the first item last row*/
+.information-block {
+  display: flex;
+  justify-content: space-between;
+}
+.information-hobby i {
+  font-size: 25px;
+  border: 1px solid rgb(18, 165, 165);
+  width: 60px;
+  height: 60px;
+  padding: 5px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.information-hobby {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.information-hobby p {
+  margin-top: 10px;
+}
+
+/*Create skill bars*/
+.information-skill .bar {
+  background: #199cdb;
+  display: inline-block;
+  height: 3px;
+  margin-right: 10px;
+  width: 45px;
+}
+.disable {
+  background: #8a8a8a !important;
+}
+
+/*Css for the rest*/
+.information-skill-title {
+  font-weight: bold;
+}
+.information-skill {
+  margin-bottom: 20px;
+}
+.tablet {
+  display: none;
+}
+.hide {
+  display: none !important;
+}
+
+/* Css for the btn and hover effect */
+.information-display-btn {
+  background: #f7d379;
+  border: none;
+  color: rgb(78, 78, 78);
+  padding: 5px 8px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-bottom: 10px;
+
+  /* hover effect */
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s ease;
+}
+.information-item:hover .information-display-btn {
+  opacity: 1;
+  visibility: visible;
+}
+/*-----------Certificate Styles-----------*/
+.certificate-bg {
+  width: 100%;
+  background-color: #f5f5f5;
+  padding: 30px 0;
+}
+.certificate {
+  width: 60%;
+  margin: 30px auto;
+}
+.certificate h2,
+.certificate p {
+  color: rgb(104, 104, 104);
+}
+.certificate h2 {
+  font-size: 25px;
+  margin-bottom: 40px;
+}
+.certificate h3 {
+  font-size: 14px;
+  margin-bottom: 10px;
+  font-weight: 500;
+  color: rgb(34, 34, 34);
+}
+.certificate p {
+  margin-bottom: 5px;
+  line-height: 1.5;
+}
+.certificate-row {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 40px;
+  border-bottom: #f0cc56 1px solid;
+}
+.certificate-img {
+  width: auto;
+  height: 100%;
+}
+.certificate-row-item {
+  display: flex;
+
+  height: 130px;
+}
+.certificate-row-item-content {
+  margin-left: 20px;
+}
+.margin-top {
+  margin-top: 40px;
+}
+.border-left {
+  border-left: 1px solid #f0cc56;
+  padding-left: 20px;
+  margin-left: 20px;
+}
+
+/*-----------Project Styles-----------*/
+.project {
+  width: 60%;
+  margin: 60px auto;
+  color: rgb(104, 104, 104);
+}
+.project h2 {
+  font-size: 25px;
+}
+.project-main {
+  margin-top: 40px;
+  display: flex;
+  justify-content: space-between;
+  height: 100%;
+}
+.project-item {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  text-decoration: none; /* bỏ gạch chân */
+  color: inherit; /* dùng màu giống text xung quanh */
+}
+.project-item:hover {
+  box-shadow: 5px 5px 15px rgba(59, 59, 59, 0.363);
+  transition: 0.3s ease;
+}
+.project-item:visited {
+  /* bỏ gạch chân và hiệu ứng sau khi click */
+  text-decoration: none;
+  color: rgb(104, 104, 104);
+}
+.project-img {
+  width: 100%;
+  height: auto;
+}
+.project-item-overall {
+  display: flex;
+  padding: 20px 0;
+  border-left: 1px solid #e7e7e7;
+  border-right: 1px solid #e7e7e7;
+}
+.project-item-position {
+  display: flex;
+}
+.position {
+  display: flex;
+  margin-left: 20px;
+}
+.project-item-name {
+  text-transform: uppercase;
+  padding: 10px 20px;
+
+  border: 1px solid #e7e7e7;
+}
+.project-item-overall .year {
+  font-size: 12px;
+  color: white;
+  background-color: rgb(39, 140, 255);
+  padding: 3px 8px;
+  border-radius: 14px;
+  align-self: center;
+  margin-left: 20px;
+}
+.project-table {
+  border-collapse: collapse;
+  border: 1px solid #e7e7e7;
+
+  /* để table kéo hết chiều cao của cột */
+  flex: 1;
+}
+.project-table tr {
+  border-bottom: 1px solid #e7e7e7;
+}
+.project-table td {
+  padding: 10px;
+  vertical-align: top;
+}
+.project-table .label {
+  width: 30%;
+}
+
+/*-----------Footer Styles-----------*/
+footer {
+  background-color: #f5f5f5;
+  height: 100px;
+
+  display: flex;
+}
+.footer-container {
+  width: 20%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.footer-container .contact {
+  display: flex;
+
+  cursor: pointer;
+  text-decoration: none;
+  color: rgb(104, 104, 104);
+}
+.footer-container i {
+  font-size: 25px;
+}
+.footer-container p {
+  align-self: center;
+}

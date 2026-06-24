@@ -1,0 +1,46 @@
+@media (max-width: 768px) {
+  /* Update layout */
+  .timeline {
+    grid-row: auto;
+    grid-column: auto;
+    order: 5;
+  }
+  .container {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .scopes {
+    order: 2;
+  }
+  .team {
+    order: 3;
+  }
+  .primary {
+    order: 4;
+  }
+
+  /* update icons  */
+  .container-item {
+    display: block;
+  }
+  svg {
+    display: block !important;
+    margin: 10px auto;
+  }
+
+  /* update scopes  */
+  .scopes .block-container {
+    display: block;
+  }
+  .scopes-item {
+    margin-bottom: 25px;
+  }
+
+  /* Update timeline  */
+
+  .timeline .item-detail {
+    margin-top: 20px;
+  }
+  .timeline .item-detail {
+    border-bottom: 1px dashed #4dd0e1;
+  }
+}

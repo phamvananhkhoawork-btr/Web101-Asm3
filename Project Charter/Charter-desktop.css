@@ -1,0 +1,88 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  color: rgb(43, 43, 43);
+  font-family: fontello, sans-serif;
+}
+
+/* Create the size, border and shadow */
+.container {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  grid-auto-rows: auto;
+  padding: 20px;
+  gap: 20px;
+  background-color: rgb(63, 131, 233);
+  box-shadow: 10px 10px 10px 3px rgba(0, 0, 0, 0.5);
+  width: 80%;
+  margin: 50px auto;
+}
+.timeline {
+  grid-row: 1/3;
+  grid-column: 3;
+}
+.block {
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 3px 3px 5px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Styles for headlines */
+h2 {
+  color: rgb(0, 102, 255);
+  font-size: 30px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid rgba(190, 190, 190, 0.719);
+  margin-bottom: 15px;
+}
+
+/* Display */
+.container-item,
+.scopes .block-container {
+  display: flex;
+}
+svg {
+  font-size: 30px;
+
+  padding: 0 4%;
+  margin: auto 0;
+}
+h3 {
+  margin-bottom: 10px;
+}
+/* style border */
+.goals .container-item,
+.timeline .item-detail {
+  border-bottom: 1px solid #d1d1d1be;
+  padding-bottom: 10px;
+}
+.container-item {
+  margin-bottom: 25px;
+}
+
+/* Timeline */
+span {
+  color: #fff;
+  background-color: #c083e4;
+  padding: 4%;
+  border-radius: 50%;
+  border: 1px solid #2f1a5096;
+  margin: auto 0;
+  margin-right: 4%;
+  font-size: 25px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+  line-height: 1;
+}
+.timeline .item-detail {
+  width: 100%;
+}
+
+/* Scopes */
+.scopes p {
+  margin-top: 10px;
+  width: 80%;
+}
